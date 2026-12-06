@@ -1,4 +1,4 @@
-URL: https://<your-subdomain>.freedev.app
+URL: https://custom-website-creat-pttg.bolt.host
 Commit: v1.0
 Test credentials: not required
-Known limitations: no contact form, no authentication; language choice not remembered after reload; hosted-site tests and manual test with another person to be completed
+

@@ -1,2 +1,2 @@
-Repository: https://github.com/<user>/tsis01-23B031061
-Vibe platform project: https://bolt.new  (TODO: paste the project URL)
+Repository: https://github.com/AltynbekMaksat/tsis01-23B031061/
+Vibe platform project: https://bolt.new/p/73484992
