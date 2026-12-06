@@ -1,0 +1,11 @@
+sequenceDiagram
+  actor V as Visitor
+  participant UI as App.tsx
+  participant C as content.ts
+  participant D as document
+  V->>UI: click RU / KZ / EN button
+  UI->>UI: setLang(l)
+  UI->>C: content[l]
+  C-->>UI: texts, alt, meta
+  UI->>D: set html lang, title, meta description
+  UI-->>V: page re-rendered in chosen language

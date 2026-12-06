@@ -1,0 +1,28 @@
+id,type,parent,text,priority,iteration
+FR-01,FR,,Visitor can switch language (kk/ru/en) from the header,high,1
+FR-02,FR,,"Intro with name, role and short description",high,1
+FR-03,FR,,"Education section: KBTU, major, school",high,1
+FR-04,FR,,Subjects section with completed subjects,medium,1
+FR-05,FR,,Interests/activities section with photos,medium,1
+FR-06,FR,,Plans section,medium,1
+FR-07,FR,,"Contact links (Telegram, GitHub) opening in a new tab",high,1
+FR-08,FR,,Privacy statement in every language,high,2
+NFR-01,NFR,,Responsive: no horizontal scroll at 375 px,high,2
+NFR-02,NFR,,"Accessibility: alt text on all images, lang attribute, meaningful title",high,2
+NFR-03,NFR,,"Privacy: no phone, address, grades or documents published",high,1
+NFR-04,NFR,,"Security: HTTPS only, no http:// assets, no secrets in repo",high,2
+NFR-05,NFR,,Performance: photos compressed (each < 200 KB),medium,2
+NFR-06,NFR,,Maintainability: all texts in one typed content file,medium,1
+US-01,US,FR-01,"As a visitor I want to read the site in Kazakh, Russian or English",high,1
+US-02,US,FR-03,As a recruiter I want to see the author's education quickly,high,1
+US-03,US,FR-07,As a visitor I want to contact the author without exposing private data,high,1
+US-04,US,NFR-01,As a mobile visitor I want the page to fit my screen,high,2
+US-05,US,NFR-02,As a screen-reader user I want images described and the page language declared,medium,2
+US-06,US,FR-08,As a visitor I want to know what data the site collects,medium,2
+AC-01,AC,US-01,"Given the home page, When I select KZ, RU or EN, Then all text, html lang and title change to that language",high,1
+AC-02,AC,US-02,"Given the home page, When I scroll to Education, Then KBTU and the school are shown in all three languages",high,1
+AC-03,AC,US-03,"Given the Contact section, When I look for contact methods, Then only Telegram and GitHub links are shown and no phone or address",high,1
+AC-04,AC,US-04,"Given a 375 px wide screen, When I open the page in any language, Then there is no horizontal scrolling",high,2
+AC-05,AC,US-05,"Given any language, When images load, Then every image has non-empty alt text and no image is broken",medium,2
+AC-06,AC,US-06,"Given any language, When I open the footer, Then a privacy statement (data-section=privacy) is visible",medium,2
+AC-07,AC,NFR-04,"Given the deployed public URL, When I open it over https://, Then it loads in all languages with no mixed content",high,2

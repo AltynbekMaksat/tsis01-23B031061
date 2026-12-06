@@ -1,0 +1,7 @@
+classDiagram
+  class App { lang; mobileMenu; render sections }
+  class InterestPhotoSlider { photos; alts; index; auto-rotate 3s }
+  class Content { kk; ru; en }
+  App --> Content : reads content[lang]
+  App --> InterestPhotoSlider : interests photos
+  App ..> lucide_react : icons

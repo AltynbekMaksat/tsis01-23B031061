@@ -1,0 +1,16 @@
+test_id,ac_id,category,steps,expected,actual,result,date,evidence,fix
+T-01,AC-01,language,"Playwright desktop: click lang-kk, lang-ru, lang-en",h1/title/html lang change per language,kk: Алтынбек Мақсат/kk; ru: Алтынбек Максат/ru; en: Altynbek Maksat/en,PASS,2026-12-06,docs/evidence/desktop_kk.png,
+T-02,AC-01,language,Playwright mobile 375px: click lang buttons in all languages,same as T-01,same as expected,PASS,2026-12-06,docs/evidence/mobile_ru.png,
+T-03,AC-01,metadata,"Check charset and viewport meta, data-testid markers lang-*",present,present,PASS,2026-12-06,,
+T-04,AC-02,content,Check data-section=education present in kk/ru/en,present,present in all three,PASS,2026-12-06,docs/evidence/desktop_en.png,
+T-05,AC-03,links,Check Contact section links,only t.me and github.com links,"two https links (Telegram, GitHub), no phone/address on page",PASS,2026-12-06,,
+T-06,AC-04,responsive,Playwright 375px: scrollWidth vs clientWidth in kk/ru/en (before fix),equal,ru: 397 > 375 (course badge overflow),FAIL,2026-12-06,,"Course cards: allow wrapping on mobile (flex-wrap, badge no nowrap below sm)"
+T-07,AC-04,responsive,Same test after fix,equal,375 = 375 in all languages,PASS,2026-12-06,docs/evidence/mobile_ru.png,fixed in App.tsx
+T-08,AC-04,responsive,Playwright desktop 1366px scroll width,no horizontal scroll,1366 = 1366,PASS,2026-12-06,docs/evidence/desktop_ru.png,
+T-09,AC-05,accessibility,Count images without alt,0,0 in all languages,PASS,2026-12-06,,
+T-10,AC-05,assets,"Check all images loaded (naturalWidth > 0), no HTTP >= 400",none broken,"0 broken, 0 bad responses",PASS,2026-12-06,,
+T-11,AC-06,privacy,Check data-section list contains privacy and all required sections in 3 languages,none missing,missing: none,PASS,2026-12-06,,
+T-12,AC-03,navigation,Mobile: open menu button data-testid=menu,6 nav links,6 links visible,PASS,2026-12-06,,
+T-13,AC-07,deployed,"Open https://<subdomain> after upload, check kk/ru/en, mobile, no mixed content",loads over HTTPS,not run yet - site not deployed when this file was generated,PENDING,,,author must run and fill
+T-14,,security,Playwright: count requests to http:// URLs,0,0 (local test),PASS,2026-12-06,,
+T-15,,manual,Manual test with at least one other person,feedback recorded,not done yet,PENDING,,,author must run and fill
